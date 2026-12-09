@@ -12,7 +12,7 @@ firmware revisions.
 
 No. The unit is a USB Printer Class device (`07/01/02`), so the kernel's `usblp`
 module gives you `/dev/usb/lp0` and everything after that is raw bytes. CUPS
-works too, but only as a pass-through — see [Printing through CUPS](../README.md#printing-through-cups).
+works too, but only as a pass-through — see [Printing through CUPS](README.md#printing-through-cups).
 
 ### It's plugged in. How do I know Linux sees it?
 
